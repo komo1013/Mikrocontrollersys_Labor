@@ -1,0 +1,10 @@
+Output
+# SEGGER Embedded Studio (SES) Ausschlüsse
+*.emSession
+*.emProject.user
+Output/
+Debug/
+Release/
+*.elf
+*.hex
+*.map
